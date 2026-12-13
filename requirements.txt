@@ -1,0 +1,9 @@
+numpy==2.3.4
+pandas==2.3.3
+fastapi==0.168.0
+uvicorn==0.56.0
+pytest==8.3.5
+httpx==0.28.1
+langgraph==1.2.24
+langchain-core==1.8.4
+langchain-openai==1.8.5
