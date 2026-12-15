@@ -28,4 +28,4 @@ pytest -q
 | Tools | 4 |
 | Model | local rules |
 
-Part of [AI Portfolio Lab](https://github.com/Irfandroid/ai-portfolio-lab). MIT licensed.
+MIT licensed.

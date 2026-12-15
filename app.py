@@ -22,7 +22,7 @@ import agent  # noqa: E402
 import ui  # noqa: E402
 import weblab  # noqa: E402
 
-REPO = "https://github.com/Irfandroid/ai-lab-langgraph-agent"
+REPO = "https://github.com/Irfandroid/langgraph-agent"
 MEMORY: dict[str, str] = {}
 
 
